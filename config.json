@@ -1,0 +1,63 @@
+{
+  "edge_pp": 8,
+  "edge_buffer_pp": 2,
+  "kelly": 0.25,
+  "cash_frac": 0.03,
+  "max_notional": 25,
+  "min_notional": 5,
+  "max_entry": 0.7,
+  "max_working_names": 3,
+  "maker_only": true,
+  "book_mult": 2.0,
+  "mean_buffer_f": 3,
+  "near_mean_edge_pp": 15,
+  "nws_gate": true,
+  "lock_taker": true,
+  "one_per_city_date": true,
+  "d0_extra_weight": 20,
+  "max_spread": 0.04,
+  "models": "ecmwf_ifs025,ecmwf_aifs025,ncep_gefs025,icon_seamless,ukmo_global_ensemble_20km,gem_global",
+  "hrrr_model": "gfs_hrrr",
+  "cities": {
+    "nyc": {
+      "lat": 40.7789,
+      "lon": -73.9692,
+      "query": "Highest temperature in NYC",
+      "station": "KNYC",
+      "tz": "America/New_York",
+      "bias_f": 0
+    },
+    "chi": {
+      "lat": 41.7868,
+      "lon": -87.7522,
+      "query": "Highest temperature in Chicago",
+      "station": "KMDW",
+      "tz": "America/Chicago",
+      "bias_f": 0
+    },
+    "mia": {
+      "lat": 25.7959,
+      "lon": -80.287,
+      "query": "Highest temperature in Miami",
+      "station": "KMIA",
+      "tz": "America/New_York",
+      "bias_f": 0
+    },
+    "lax": {
+      "lat": 33.9425,
+      "lon": -118.4081,
+      "query": "Highest temperature in Los Angeles",
+      "station": "KLAX",
+      "tz": "America/Los_Angeles",
+      "bias_f": 0
+    },
+    "sfo": {
+      "lat": 37.6189,
+      "lon": -122.375,
+      "query": "Highest temperature in San Francisco",
+      "station": "KSFO",
+      "tz": "America/Los_Angeles",
+      "bias_f": 0
+    }
+  }
+}

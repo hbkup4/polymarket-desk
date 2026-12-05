@@ -1,0 +1,9 @@
+credentials
+credentials/
+*.key
+*.pem
+cdp-api-key.json
+.env
+audit/
+__pycache__/
+.DS_Store
